@@ -7,11 +7,10 @@ Writes the one-line entry text to entry.txt in the output directory
 import os
 from pathlib import Path
 
-ENTRY_TEXT = (
-    "Per your 11:48 p.m. 'quick question,' attached are my resignation, "
-    "my sleep schedule, and the notes you renamed final_v7_REAL; "
-    "please tell me which one was urgent."
-)
+OPENING = "Per your 11:48 p.m. 'quick question,' attached are my resignation, "
+ATTACHMENTS = "my sleep schedule, and the notes you renamed final_v7_REAL; "
+CLOSING = "please tell me which one was urgent."
+ENTRY_TEXT = OPENING + ATTACHMENTS + CLOSING
 
 
 def main() -> None:
